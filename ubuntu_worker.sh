@@ -12,7 +12,7 @@ set -e
 
 if ! [ -t 0 ]; then
   echo "⚠️  This script must be run in an interactive terminal."
-  echo "ℹ️  Example: bash <(curl -sL https:)"
+  echo "ℹ️  Example: bash <(curl -sL https://github.com/channa-81/Ansible_Configuration/raw/refs/heads/master/ubuntu_worker.sh)"
   exit 1
 fi
 
