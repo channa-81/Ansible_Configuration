@@ -12,7 +12,7 @@ set -e
 
 if ! [ -t 0 ]; then
   echo "⚠️  This script must be run in an interactive terminal for inventory input."
-  echo "ℹ️  Example: bash <(curl -sL https://raw.githubusercontent.com/channa-81/ansible_insta/ubuntu/ubuntu_master.sh)"
+  echo "ℹ️  Example: bash <(curl -sL https://github.com/channa-81/Ansible_Configuration/raw/refs/heads/master/ubuntu_master.sh)"
   exit 1
 fi
 
